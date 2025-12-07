@@ -1,0 +1,15 @@
+RESUME SETUP INSTRUCTIONS
+=========================
+
+To enable the resume download functionality on your portfolio website:
+
+1. Place your resume file in this directory (/home/vibecode/workspace/public/)
+2. Rename it to: resume.pdf
+3. The file must be named exactly "resume.pdf" (all lowercase)
+
+Your resume will then be downloadable from the portfolio website's "Download Resume" button.
+
+Current location: /home/vibecode/workspace/public/resume.pdf
+
+Note: Files placed in the /public folder are automatically served by Next.js at the root URL.
+Example: public/resume.pdf becomes accessible at https://yoursite.com/resume.pdf

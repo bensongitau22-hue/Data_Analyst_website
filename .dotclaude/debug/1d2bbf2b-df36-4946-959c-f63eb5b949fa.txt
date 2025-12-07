@@ -1,0 +1,365 @@
+2025-12-07T00:29:57.155Z [DEBUG] Watching for changes in setting files /home/vibecode/.claude/settings.json...
+2025-12-07T00:29:57.165Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-07T00:29:57.165Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-07T00:29:57.165Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-07T00:29:57.165Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-12-07T00:29:57.165Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-12-07T00:29:57.166Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-07T00:29:57.169Z [DEBUG] Total LSP servers loaded: 0
+2025-12-07T00:29:57.171Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.1587.1765067397171
+2025-12-07T00:29:57.171Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:29:57.174Z [DEBUG] Temp file written successfully, size: 44970 bytes
+2025-12-07T00:29:57.174Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:29:57.174Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.1587.1765067397171 to /home/vibecode/.claude.json
+2025-12-07T00:29:57.174Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:29:57.175Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-12-07T00:29:57.175Z [DEBUG] LSP manager initialized with 0 servers
+2025-12-07T00:29:57.175Z [DEBUG] LSP server manager initialized successfully
+2025-12-07T00:29:57.175Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-07T00:29:57.188Z [DEBUG] Loading skills from directories: managed=/etc/claude-code/.claude/skills, user=/home/vibecode/.claude/skills, project=/home/vibecode/workspace/.claude/skills
+2025-12-07T00:29:57.188Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-12-07T00:29:57.232Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2025-12-07T00:29:57.232Z [DEBUG] Looking for shell config file: /home/vibecode/.bashrc
+2025-12-07T00:29:57.232Z [DEBUG] Snapshots directory: /home/vibecode/.claude/shell-snapshots
+2025-12-07T00:29:57.233Z [DEBUG] Creating snapshot at: /home/vibecode/.claude/shell-snapshots/snapshot-bash-1765067397232-pv8x02.sh
+2025-12-07T00:29:57.233Z [DEBUG] Shell binary exists: true
+2025-12-07T00:29:57.233Z [DEBUG] Execution timeout: 10000ms
+2025-12-07T00:29:57.237Z [DEBUG] Writing to temp file: /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067397236
+2025-12-07T00:29:57.239Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-07T00:29:57.239Z [DEBUG] Renaming /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067397236 to /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json
+2025-12-07T00:29:57.239Z [DEBUG] File /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json written atomically
+2025-12-07T00:29:57.241Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-07T00:29:57.241Z [DEBUG] Total plugin skills loaded: 0
+2025-12-07T00:29:57.241Z [DEBUG] Total plugin commands loaded: 0
+2025-12-07T00:29:57.241Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-07T00:29:57.250Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-07T00:29:57.250Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-07T00:29:57.250Z [DEBUG] Total plugin agents loaded: 0
+2025-12-07T00:29:57.261Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.1587.1765067397261
+2025-12-07T00:29:57.261Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:29:57.264Z [DEBUG] Temp file written successfully, size: 44970 bytes
+2025-12-07T00:29:57.264Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:29:57.264Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.1587.1765067397261 to /home/vibecode/.claude.json
+2025-12-07T00:29:57.264Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:29:57.277Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2025-12-07T00:29:57.277Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:29:57.277Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2025-12-07T00:29:57.302Z [DEBUG] Git remote URL: https://019af60c-912a-7cd3-b970-913a8a42dbd1:notrequired@git.vibecodeapp.com/019af60c-912a-7cd3-b970-913a8a42dbd1.git
+2025-12-07T00:29:57.302Z [DEBUG] Could not parse repository from: https://019af60c-912a-7cd3-b970-913a8a42dbd1:notrequired@git.vibecodeapp.com/019af60c-912a-7cd3-b970-913a8a42dbd1.git
+2025-12-07T00:29:57.302Z [DEBUG] Parsed repository: null from URL: https://019af60c-912a-7cd3-b970-913a8a42dbd1:notrequired@git.vibecodeapp.com/019af60c-912a-7cd3-b970-913a8a42dbd1.git
+2025-12-07T00:29:57.302Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-07T00:29:57.339Z [DEBUG] Ripgrep first use test: PASSED (mode=system, path=rg)
+2025-12-07T00:29:57.356Z [DEBUG] Shell snapshot created successfully (1655 bytes)
+2025-12-07T00:29:57.406Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.1587.1765067397406
+2025-12-07T00:29:57.406Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:29:57.408Z [DEBUG] Temp file written successfully, size: 44862 bytes
+2025-12-07T00:29:57.408Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:29:57.408Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.1587.1765067397406 to /home/vibecode/.claude.json
+2025-12-07T00:29:57.409Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:29:57.412Z [DEBUG] performStartupChecks called
+2025-12-07T00:29:57.412Z [DEBUG] Starting background plugin installations
+2025-12-07T00:29:57.412Z [DEBUG] performBackgroundPluginInstallations called
+2025-12-07T00:29:57.421Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.1587.1765067397421
+2025-12-07T00:29:57.421Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:29:57.424Z [DEBUG] Temp file written successfully, size: 44970 bytes
+2025-12-07T00:29:57.424Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:29:57.424Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.1587.1765067397421 to /home/vibecode/.claude.json
+2025-12-07T00:29:57.424Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:29:57.424Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-07T00:29:57.425Z [DEBUG] Setting installation status: 0 marketplaces, 0 installable plugins, 0 uninstallable plugins
+2025-12-07T00:29:57.435Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2025-12-07T00:29:57.437Z [DEBUG] Getting matching hook commands for SubagentStart with query: Explore
+2025-12-07T00:29:57.437Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:29:57.437Z [DEBUG] Matched 0 unique hooks for query "Explore" (0 before deduplication)
+2025-12-07T00:29:57.437Z [DEBUG] Getting matching hook commands for SubagentStart with query: Plan
+2025-12-07T00:29:57.437Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:29:57.437Z [DEBUG] Matched 0 unique hooks for query "Plan" (0 before deduplication)
+2025-12-07T00:29:57.441Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.1587.1765067397441
+2025-12-07T00:29:57.441Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:29:57.444Z [DEBUG] Temp file written successfully, size: 44970 bytes
+2025-12-07T00:29:57.444Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:29:57.444Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.1587.1765067397441 to /home/vibecode/.claude.json
+2025-12-07T00:29:57.444Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:29:57.466Z [DEBUG] Summarizing all 53 messages (~42838 tokens)
+2025-12-07T00:29:58.734Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:29:59.099Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:30:00.538Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-12-07T00:30:00.538Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:30:00.538Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-07T00:30:01.275Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:30:05.072Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-12-07T00:30:05.072Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:30:05.072Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-07T00:30:17.499Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.1587.1765067417499
+2025-12-07T00:30:17.499Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:30:17.502Z [DEBUG] Temp file written successfully, size: 44970 bytes
+2025-12-07T00:30:17.502Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:30:17.502Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.1587.1765067417499 to /home/vibecode/.claude.json
+2025-12-07T00:30:17.502Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:31:09.874Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:31:09.875Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:31:09.878Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:31:09.878Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:31:09.899Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-07T00:31:09.899Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:09.899Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-07T00:31:09.900Z [DEBUG] FileHistory: Added snapshot for b4e43ee7-8d55-49f0-9eff-eb99ec8e4ad9, tracking 0 files
+2025-12-07T00:31:09.924Z [DEBUG] Total plugin output styles loaded: 0
+2025-12-07T00:31:09.938Z [DEBUG] Slash commands included in SlashCommand tool:
+2025-12-07T00:31:09.938Z [DEBUG] Skills and commands included in Skill tool:
+2025-12-07T00:31:11.064Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:31:13.862Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:31:16.532Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-07T00:31:16.535Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-07T00:31:16.537Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-07T00:31:16.542Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-12-07T00:31:16.542Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:16.542Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:16.542Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-12-07T00:31:16.542Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:16.542Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:16.542Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-12-07T00:31:16.542Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:16.542Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:16.542Z [DEBUG] executePreToolHooks called for tool: Read
+2025-12-07T00:31:16.545Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-12-07T00:31:16.545Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:16.545Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:31:16.623Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-12-07T00:31:16.623Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:16.623Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:31:18.218Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-12-07T00:31:18.218Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:18.218Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:18.296Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-12-07T00:31:18.296Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:18.296Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:18.368Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-12-07T00:31:18.368Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:18.368Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:18.386Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:31:18.386Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:31:18.388Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:31:18.388Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:31:22.125Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:31:22.849Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-07T00:31:22.851Z [DEBUG] executePreToolHooks called for tool: Glob
+2025-12-07T00:31:22.854Z [DEBUG] executePreToolHooks called for tool: Read
+2025-12-07T00:31:22.856Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-12-07T00:31:22.856Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:22.856Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:22.856Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2025-12-07T00:31:22.856Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:22.856Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:22.856Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-12-07T00:31:22.856Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:22.856Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:31:22.899Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-12-07T00:31:22.899Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:22.899Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:31:24.003Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-12-07T00:31:24.003Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:24.003Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:24.098Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2025-12-07T00:31:24.098Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:24.098Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2025-12-07T00:31:24.117Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:31:24.117Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:31:24.119Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:31:24.119Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:31:28.443Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:31:29.651Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-12-07T00:31:29.654Z [DEBUG] executePreToolHooks called for tool: Read
+2025-12-07T00:31:29.657Z [DEBUG] executePreToolHooks called for tool: Read
+2025-12-07T00:31:29.659Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-12-07T00:31:29.659Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:29.659Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-12-07T00:31:29.659Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-12-07T00:31:29.659Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:29.659Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:31:29.659Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-12-07T00:31:29.659Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:29.659Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:31:29.690Z [DEBUG] No session environment scripts found
+2025-12-07T00:31:29.711Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-12-07T00:31:29.711Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:29.712Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:31:29.712Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-12-07T00:31:29.712Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:29.712Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:31:29.750Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-12-07T00:31:29.750Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:29.750Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-12-07T00:31:29.776Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:31:29.776Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:31:29.777Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:31:29.777Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:31:30.316Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:31:33.692Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:31:41.204Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-12-07T00:31:41.206Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-12-07T00:31:41.206Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:41.206Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-12-07T00:31:41.213Z [DEBUG] Writing to temp file: /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067501213
+2025-12-07T00:31:41.213Z [DEBUG] Preserving file permissions: 100600
+2025-12-07T00:31:41.215Z [DEBUG] Temp file written successfully, size: 798 bytes
+2025-12-07T00:31:41.215Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:31:41.215Z [DEBUG] Renaming /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067501213 to /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json
+2025-12-07T00:31:41.215Z [DEBUG] File /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json written atomically
+2025-12-07T00:31:41.223Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-12-07T00:31:41.223Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:41.223Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-12-07T00:31:41.252Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:31:41.252Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:31:41.254Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:31:41.254Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:31:45.984Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:31:46.858Z [DEBUG] executePreToolHooks called for tool: Bash
+2025-12-07T00:31:46.860Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2025-12-07T00:31:46.860Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:46.860Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-12-07T00:31:47.576Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:31:47.606Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2025-12-07T00:31:47.606Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:31:47.606Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2025-12-07T00:31:47.624Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:31:47.624Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:31:47.630Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:31:47.630Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:31:48.173Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:31:51.178Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:32:52.012Z [DEBUG] executePreToolHooks called for tool: Write
+2025-12-07T00:32:52.014Z [DEBUG] Getting matching hook commands for PreToolUse with query: Write
+2025-12-07T00:32:52.014Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:32:52.014Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-12-07T00:32:52.022Z [DEBUG] FileHistory: Tracked file modification for /home/vibecode/workspace/src/app/dashboard/sales/page.tsx
+2025-12-07T00:32:52.036Z [DEBUG] Writing to temp file: /home/vibecode/workspace/src/app/dashboard/sales/page.tsx.tmp.1587.1765067572036
+2025-12-07T00:32:52.039Z [DEBUG] Temp file written successfully, size: 17368 bytes
+2025-12-07T00:32:52.039Z [DEBUG] Renaming /home/vibecode/workspace/src/app/dashboard/sales/page.tsx.tmp.1587.1765067572036 to /home/vibecode/workspace/src/app/dashboard/sales/page.tsx
+2025-12-07T00:32:52.039Z [DEBUG] File /home/vibecode/workspace/src/app/dashboard/sales/page.tsx written atomically
+2025-12-07T00:32:52.044Z [DEBUG] Getting matching hook commands for PostToolUse with query: Write
+2025-12-07T00:32:52.044Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:32:52.044Z [DEBUG] Matched 0 unique hooks for query "Write" (0 before deduplication)
+2025-12-07T00:32:52.104Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:32:52.104Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:32:52.108Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:32:52.108Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:32:56.940Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:33:00.970Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-12-07T00:33:00.973Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-12-07T00:33:00.973Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:33:00.973Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-12-07T00:33:00.979Z [DEBUG] Writing to temp file: /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067580979
+2025-12-07T00:33:00.979Z [DEBUG] Preserving file permissions: 100600
+2025-12-07T00:33:00.982Z [DEBUG] Temp file written successfully, size: 806 bytes
+2025-12-07T00:33:00.982Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:33:00.982Z [DEBUG] Renaming /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067580979 to /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json
+2025-12-07T00:33:00.982Z [DEBUG] File /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json written atomically
+2025-12-07T00:33:00.989Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-12-07T00:33:00.989Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:33:00.989Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-12-07T00:33:01.007Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:33:01.007Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:33:01.010Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:33:01.010Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:33:06.012Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:33:07.306Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:33:07.306Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:33:07.308Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:33:07.308Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:33:11.390Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:33:19.129Z [DEBUG] executePreToolHooks called for tool: Edit
+2025-12-07T00:33:19.131Z [DEBUG] Getting matching hook commands for PreToolUse with query: Edit
+2025-12-07T00:33:19.131Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:33:19.131Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-12-07T00:33:19.141Z [DEBUG] FileHistory: Tracked file modification for /home/vibecode/workspace/src/app/page.tsx
+2025-12-07T00:33:19.146Z [DEBUG] Writing to temp file: /home/vibecode/workspace/src/app/page.tsx.tmp.1587.1765067599146
+2025-12-07T00:33:19.146Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:33:19.148Z [DEBUG] Temp file written successfully, size: 24860 bytes
+2025-12-07T00:33:19.148Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:33:19.148Z [DEBUG] Renaming /home/vibecode/workspace/src/app/page.tsx.tmp.1587.1765067599146 to /home/vibecode/workspace/src/app/page.tsx
+2025-12-07T00:33:19.148Z [DEBUG] File /home/vibecode/workspace/src/app/page.tsx written atomically
+2025-12-07T00:33:19.153Z [DEBUG] Getting matching hook commands for PostToolUse with query: Edit
+2025-12-07T00:33:19.153Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:33:19.153Z [DEBUG] Matched 0 unique hooks for query "Edit" (0 before deduplication)
+2025-12-07T00:33:19.192Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:33:19.192Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:33:19.194Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:33:19.194Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:33:24.778Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:33:25.403Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-12-07T00:33:25.405Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-12-07T00:33:25.405Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:33:25.405Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-12-07T00:33:25.412Z [DEBUG] Writing to temp file: /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067605412
+2025-12-07T00:33:25.412Z [DEBUG] Preserving file permissions: 100600
+2025-12-07T00:33:25.415Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-07T00:33:25.415Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:33:25.415Z [DEBUG] Renaming /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067605412 to /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json
+2025-12-07T00:33:25.415Z [DEBUG] File /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json written atomically
+2025-12-07T00:33:25.420Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-12-07T00:33:25.420Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:33:25.420Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-12-07T00:33:25.436Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:33:25.436Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:33:25.438Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:33:25.438Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:33:29.690Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:33:35.699Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2025-12-07T00:33:35.699Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:33:35.699Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-07T00:33:35.706Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.1587.1765067615706
+2025-12-07T00:33:35.706Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:33:35.709Z [DEBUG] Temp file written successfully, size: 44995 bytes
+2025-12-07T00:33:35.709Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:33:35.709Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.1587.1765067615706 to /home/vibecode/.claude.json
+2025-12-07T00:33:35.709Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:33:35.711Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.1587.1765067615711
+2025-12-07T00:33:35.711Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:33:35.715Z [DEBUG] Temp file written successfully, size: 44995 bytes
+2025-12-07T00:33:35.715Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:33:35.715Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.1587.1765067615711 to /home/vibecode/.claude.json
+2025-12-07T00:33:35.715Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:34:57.297Z [DEBUG] Failed to check metrics opt-out status: Request failed with status code 401
+2025-12-07T00:34:57.297Z [DEBUG] Metrics export disabled by organization setting
+2025-12-07T00:37:31.252Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:37:31.252Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:37:31.254Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:37:31.254Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:37:31.266Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2025-12-07T00:37:31.266Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:37:31.266Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-07T00:37:31.267Z [DEBUG] FileHistory: Making snapshot for message 05eaae4b-18f2-4cf3-a2e1-c93aeafddeca
+2025-12-07T00:37:31.274Z [DEBUG] FileHistory: Added snapshot for 05eaae4b-18f2-4cf3-a2e1-c93aeafddeca, tracking 2 files
+2025-12-07T00:37:33.207Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:37:35.780Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:37:41.109Z [DEBUG] executePreToolHooks called for tool: TodoWrite
+2025-12-07T00:37:41.111Z [DEBUG] Getting matching hook commands for PreToolUse with query: TodoWrite
+2025-12-07T00:37:41.111Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:37:41.111Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-12-07T00:37:41.117Z [DEBUG] Writing to temp file: /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067861117
+2025-12-07T00:37:41.117Z [DEBUG] Preserving file permissions: 100600
+2025-12-07T00:37:41.119Z [DEBUG] Temp file written successfully, size: 469 bytes
+2025-12-07T00:37:41.119Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:37:41.119Z [DEBUG] Renaming /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json.tmp.1587.1765067861117 to /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json
+2025-12-07T00:37:41.119Z [DEBUG] File /home/vibecode/.claude/todos/1d2bbf2b-df36-4946-959c-f63eb5b949fa-agent-1d2bbf2b-df36-4946-959c-f63eb5b949fa.json written atomically
+2025-12-07T00:37:41.126Z [DEBUG] Getting matching hook commands for PostToolUse with query: TodoWrite
+2025-12-07T00:37:41.126Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:37:41.126Z [DEBUG] Matched 0 unique hooks for query "TodoWrite" (0 before deduplication)
+2025-12-07T00:37:41.153Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:37:41.153Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:37:41.155Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:37:41.155Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:37:45.143Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:37:46.786Z [DEBUG] executePreToolHooks called for tool: Read
+2025-12-07T00:37:46.788Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2025-12-07T00:37:46.788Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:37:46.789Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:37:46.803Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2025-12-07T00:37:46.803Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:37:46.803Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2025-12-07T00:37:46.826Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2025-12-07T00:37:46.826Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2025-12-07T00:37:46.832Z [DEBUG] Hooks: Found 0 total hooks in registry
+2025-12-07T00:37:46.832Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2025-12-07T00:37:50.772Z [DEBUG] Stream started - received first chunk

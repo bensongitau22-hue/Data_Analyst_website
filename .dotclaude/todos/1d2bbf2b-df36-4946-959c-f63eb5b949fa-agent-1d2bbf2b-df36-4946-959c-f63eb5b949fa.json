@@ -1,0 +1,17 @@
+[
+  {
+    "content": "Replace mock data with realistic business data",
+    "status": "in_progress",
+    "activeForm": "Replacing mock data with realistic business data"
+  },
+  {
+    "content": "Add realistic product names and trends",
+    "status": "pending",
+    "activeForm": "Adding realistic product names and trends"
+  },
+  {
+    "content": "Create coherent seasonal patterns",
+    "status": "pending",
+    "activeForm": "Creating coherent seasonal patterns"
+  }
+]

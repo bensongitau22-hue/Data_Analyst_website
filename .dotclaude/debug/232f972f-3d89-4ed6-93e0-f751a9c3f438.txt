@@ -1,0 +1,87 @@
+2025-12-07T00:17:41.166Z [DEBUG] Watching for changes in setting files /home/vibecode/.claude/settings.json...
+2025-12-07T00:17:41.176Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2025-12-07T00:17:41.176Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2025-12-07T00:17:41.176Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2025-12-07T00:17:41.176Z [DEBUG] [LSP SERVER MANAGER] initialize() called
+2025-12-07T00:17:41.176Z [DEBUG] [LSP SERVER MANAGER] Calling getAllLspServers()
+2025-12-07T00:17:41.177Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2025-12-07T00:17:41.180Z [DEBUG] Total LSP servers loaded: 0
+2025-12-07T00:17:41.182Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.808.1765066661182
+2025-12-07T00:17:41.182Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:17:41.185Z [DEBUG] Temp file written successfully, size: 44838 bytes
+2025-12-07T00:17:41.185Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:17:41.185Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.808.1765066661182 to /home/vibecode/.claude.json
+2025-12-07T00:17:41.185Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:17:41.186Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2025-12-07T00:17:41.186Z [DEBUG] LSP manager initialized with 0 servers
+2025-12-07T00:17:41.186Z [DEBUG] LSP server manager initialized successfully
+2025-12-07T00:17:41.186Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2025-12-07T00:17:41.199Z [DEBUG] Loading skills from directories: managed=/etc/claude-code/.claude/skills, user=/home/vibecode/.claude/skills, project=/home/vibecode/workspace/.claude/skills
+2025-12-07T00:17:41.199Z [DEBUG] >>>>> getPluginSkills CALLED <<<<<
+2025-12-07T00:17:41.243Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2025-12-07T00:17:41.243Z [DEBUG] Looking for shell config file: /home/vibecode/.bashrc
+2025-12-07T00:17:41.243Z [DEBUG] Snapshots directory: /home/vibecode/.claude/shell-snapshots
+2025-12-07T00:17:41.244Z [DEBUG] Creating snapshot at: /home/vibecode/.claude/shell-snapshots/snapshot-bash-1765066661243-15nqu5.sh
+2025-12-07T00:17:41.244Z [DEBUG] Shell binary exists: true
+2025-12-07T00:17:41.244Z [DEBUG] Execution timeout: 10000ms
+2025-12-07T00:17:41.247Z [DEBUG] Writing to temp file: /home/vibecode/.claude/todos/232f972f-3d89-4ed6-93e0-f751a9c3f438-agent-232f972f-3d89-4ed6-93e0-f751a9c3f438.json.tmp.808.1765066661247
+2025-12-07T00:17:41.250Z [DEBUG] Temp file written successfully, size: 2 bytes
+2025-12-07T00:17:41.250Z [DEBUG] Renaming /home/vibecode/.claude/todos/232f972f-3d89-4ed6-93e0-f751a9c3f438-agent-232f972f-3d89-4ed6-93e0-f751a9c3f438.json.tmp.808.1765066661247 to /home/vibecode/.claude/todos/232f972f-3d89-4ed6-93e0-f751a9c3f438-agent-232f972f-3d89-4ed6-93e0-f751a9c3f438.json
+2025-12-07T00:17:41.250Z [DEBUG] File /home/vibecode/.claude/todos/232f972f-3d89-4ed6-93e0-f751a9c3f438-agent-232f972f-3d89-4ed6-93e0-f751a9c3f438.json written atomically
+2025-12-07T00:17:41.252Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2025-12-07T00:17:41.252Z [DEBUG] Total plugin skills loaded: 0
+2025-12-07T00:17:41.252Z [DEBUG] Total plugin commands loaded: 0
+2025-12-07T00:17:41.252Z [DEBUG] Registered 0 hooks from 0 plugins
+2025-12-07T00:17:41.261Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, duplicates removed: 0)
+2025-12-07T00:17:41.261Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2025-12-07T00:17:41.261Z [DEBUG] Total plugin agents loaded: 0
+2025-12-07T00:17:41.269Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.808.1765066661269
+2025-12-07T00:17:41.269Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:17:41.271Z [DEBUG] Temp file written successfully, size: 44838 bytes
+2025-12-07T00:17:41.271Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:17:41.271Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.808.1765066661269 to /home/vibecode/.claude.json
+2025-12-07T00:17:41.272Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:17:41.283Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2025-12-07T00:17:41.283Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:17:41.283Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2025-12-07T00:17:41.313Z [DEBUG] Git remote URL: https://019af60c-912a-7cd3-b970-913a8a42dbd1:notrequired@git.vibecodeapp.com/019af60c-912a-7cd3-b970-913a8a42dbd1.git
+2025-12-07T00:17:41.315Z [DEBUG] Could not parse repository from: https://019af60c-912a-7cd3-b970-913a8a42dbd1:notrequired@git.vibecodeapp.com/019af60c-912a-7cd3-b970-913a8a42dbd1.git
+2025-12-07T00:17:41.315Z [DEBUG] Parsed repository: null from URL: https://019af60c-912a-7cd3-b970-913a8a42dbd1:notrequired@git.vibecodeapp.com/019af60c-912a-7cd3-b970-913a8a42dbd1.git
+2025-12-07T00:17:41.315Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2025-12-07T00:17:41.335Z [DEBUG] Ripgrep first use test: PASSED (mode=system, path=rg)
+2025-12-07T00:17:41.355Z [DEBUG] Shell snapshot created successfully (1655 bytes)
+2025-12-07T00:17:41.403Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.808.1765066661403
+2025-12-07T00:17:41.403Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:17:41.406Z [DEBUG] Temp file written successfully, size: 44730 bytes
+2025-12-07T00:17:41.406Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:17:41.406Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.808.1765066661403 to /home/vibecode/.claude.json
+2025-12-07T00:17:41.406Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:17:41.409Z [DEBUG] performStartupChecks called
+2025-12-07T00:17:41.409Z [DEBUG] Starting background plugin installations
+2025-12-07T00:17:41.410Z [DEBUG] performBackgroundPluginInstallations called
+2025-12-07T00:17:41.419Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.808.1765066661419
+2025-12-07T00:17:41.419Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:17:41.421Z [DEBUG] Temp file written successfully, size: 44838 bytes
+2025-12-07T00:17:41.421Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:17:41.421Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.808.1765066661419 to /home/vibecode/.claude.json
+2025-12-07T00:17:41.421Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:17:41.421Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2025-12-07T00:17:41.422Z [DEBUG] Setting installation status: 0 marketplaces, 0 installable plugins, 0 uninstallable plugins
+2025-12-07T00:17:41.431Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2025-12-07T00:17:41.433Z [DEBUG] Getting matching hook commands for SubagentStart with query: Explore
+2025-12-07T00:17:41.433Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:17:41.433Z [DEBUG] Matched 0 unique hooks for query "Explore" (0 before deduplication)
+2025-12-07T00:17:41.433Z [DEBUG] Getting matching hook commands for SubagentStart with query: Plan
+2025-12-07T00:17:41.433Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:17:41.433Z [DEBUG] Matched 0 unique hooks for query "Plan" (0 before deduplication)
+2025-12-07T00:17:41.438Z [DEBUG] Writing to temp file: /home/vibecode/.claude.json.tmp.808.1765066661438
+2025-12-07T00:17:41.438Z [DEBUG] Preserving file permissions: 100644
+2025-12-07T00:17:41.440Z [DEBUG] Temp file written successfully, size: 44838 bytes
+2025-12-07T00:17:41.440Z [DEBUG] Applied original permissions to temp file
+2025-12-07T00:17:41.440Z [DEBUG] Renaming /home/vibecode/.claude.json.tmp.808.1765066661438 to /home/vibecode/.claude.json
+2025-12-07T00:17:41.440Z [DEBUG] File /home/vibecode/.claude.json written atomically
+2025-12-07T00:17:42.889Z [DEBUG] Stream started - received first chunk
+2025-12-07T00:17:43.805Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2025-12-07T00:17:43.805Z [DEBUG] Found 0 hook matchers in settings
+2025-12-07T00:17:43.805Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2025-12-07T00:17:44.985Z [DEBUG] Stream started - received first chunk
